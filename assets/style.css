@@ -662,3 +662,15 @@ html:not(.js) .bar i { width: var(--pct); }
     .pf-split::before { display: none; }
     .pf-cols { columns: 1; }
 }
+
+/* ===== PORTFOLIO 8 PAGES (menu plus compact) ===== */
+.page-pf .brand span:last-child { white-space: nowrap; }
+.page-pf .nav-links { gap: 2px; }
+.page-pf .nav-links a { white-space: nowrap; padding: 9px 12px; font-size: 0.86rem; }
+@media (min-width: 861px) and (max-width: 1320px) {
+    .page-pf .nav-links a svg { display: none; }
+    .page-pf .nav-links a { padding: 8px 10px; }
+}
+@media (min-width: 861px) and (max-width: 1080px) {
+    .page-pf .brand span:last-child { display: none; }
+}
