@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil — CodeCrew</title>
+    <link rel="icon" href="assets/img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-index">
+
+    <div class="curtain" aria-hidden="true">
+        <div class="curtain-inner">
+            <img src="assets/img/logo.png" alt="">
+            <span class="curtain-count">0</span>
+        </div>
+    </div>
+    <div class="scroll-bar" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="backdrop" aria-hidden="true">
+        <span class="glow glow-a"></span>
+        <span class="glow glow-b"></span>
+        <span class="grid-lines"></span>
+    </div>
+
+    <header class="nav">
+        <a href="index.html" class="brand">
+            <img src="assets/img/logo.png" alt="Logo CodeCrew">
+            <span>CodeCrew</span>
+        </a>
+        <nav class="nav-links" id="nav-links">
+                            <a href="index.html" class="active" aria-current="page"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Accueil</span></a>
+                            <a href="ecole.html"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg><span>École</span></a>
+                            <a href="groupe.html"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Groupe</span></a>
+                            <a href="cours.html"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg><span>Cours</span></a>
+                            <a href="documents.html"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg><span>Documents</span></a>
+                            <a href="binome.html"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Portfolio</span></a>
+                            <a href="portfolio.html"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></svg><span>Projet</span></a>
+                            <a href="tp.html"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg><span>TP</span></a>
+                    </nav>
+        <button class="burger" type="button" aria-label="Ouvrir le menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span></button>
+    </header>
+
+    <main>
+
+<section class="hero">
+    <canvas class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+        <div>
+            <span class="eyebrow" data-reveal>BTS SIO 1re année · IRIS Paris</span>
+            <h1 class="h-display" data-split>On code.<br>On documente.<br><span class="hl">On partage.</span></h1>
+            <p class="typed-line" data-reveal style="--d:.5s">&gt; cours &amp; exercices en <b data-typed='["algorithmique","langage C","PHP"]'>algorithmique</b><span class="caret"></span></p>
+            <p class="lead" data-reveal style="--d:.6s">Le site e-enseignement de quatre étudiants en BTS SIO : notre école, nos profils et nos travaux pratiques, écrits en trois langages et exécutables en direct.</p>
+            <div class="btn-row" data-reveal style="--d:.7s">
+                <a href="cours.html" class="btn btn-primary magnetic">Lancer les exercices <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                <a href="groupe.html" class="btn btn-ghost magnetic"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Rencontrer l'équipe</a>
+            </div>
+        </div>
+        <div data-reveal="right" style="--d:.4s">
+            <div class="window hero-window" data-terminal='[{&quot;t&quot;:&quot;cmd&quot;,&quot;s&quot;:&quot;.\/crew --list&quot;},{&quot;t&quot;:&quot;out&quot;,&quot;h&quot;:&quot;→ &lt;span class=\&quot;t-name\&quot;&gt;Helder &lt;\/span&gt; Développement web · Python · C&quot;},{&quot;t&quot;:&quot;out&quot;,&quot;h&quot;:&quot;→ &lt;span class=\&quot;t-name\&quot;&gt;Adam   &lt;\/span&gt; Algorithmique · Mathématiques&quot;},{&quot;t&quot;:&quot;out&quot;,&quot;h&quot;:&quot;→ &lt;span class=\&quot;t-name\&quot;&gt;Kerian &lt;\/span&gt; Lua · SQL · Dev de jeux&quot;},{&quot;t&quot;:&quot;out&quot;,&quot;h&quot;:&quot;→ &lt;span class=\&quot;t-name\&quot;&gt;Fabio  &lt;\/span&gt; Cybersécurité · Sécurité réseau&quot;},{&quot;t&quot;:&quot;cmd&quot;,&quot;s&quot;:&quot;php cours.php --run&quot;},{&quot;t&quot;:&quot;ok&quot;,&quot;h&quot;:&quot;✓ 7 exercices · Algo · C · PHP&quot;},{&quot;t&quot;:&quot;ok&quot;,&quot;h&quot;:&quot;✓ exécution côté serveur : OK&quot;}]'>
+                <div class="window-bar"><i></i><i></i><i></i><span>codecrew — bash</span></div>
+                <div class="window-body"></div>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><i></i>Scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+                    <span>Algorithmique</span>
+                    <span>Langage C</span>
+                    <span>PHP</span>
+                    <span>HTML / CSS</span>
+                    <span>SQL</span>
+                    <span>Réseaux</span>
+                    <span>Cybersécurité</span>
+                    <span>Linux</span>
+                    <span>Algorithmique</span>
+                    <span>Langage C</span>
+                    <span>PHP</span>
+                    <span>HTML / CSS</span>
+                    <span>SQL</span>
+                    <span>Réseaux</span>
+                    <span>Cybersécurité</span>
+                    <span>Linux</span>
+            </div>
+</div>
+
+<section class="section">
+    <div class="wrap">
+        <div class="stats" data-reveal>
+            <div class="stat"><b><span data-count="4">0</span></b><span>étudiants, une équipe</span></div>
+            <div class="stat"><b><span data-count="7">0</span></b><span>exercices corrigés</span></div>
+            <div class="stat"><b><span data-count="3">0</span></b><span>langages : Algo, C, PHP</span></div>
+            <div class="stat"><b><span data-count="100">0</span><em>%</em></b><span>exécutable en ligne</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="padding-top:0">
+    <div class="wrap">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow" data-reveal>Explorer</span>
+                <h2 class="h-section" data-split>Trois espaces,<br><span class="outline">un seul site.</span></h2>
+            </div>
+            <p class="lead" data-reveal>Tout ce qu'il faut pour comprendre d'où l'on vient, qui l'on est et ce que l'on sait faire.</p>
+        </div>
+
+        <div class="bento" data-stagger>
+            <a href="cours.html" class="card tilt b-wide" style="--accent:var(--teal)">
+                <span class="big-num">01</span>
+                <span class="icon-badge"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg></span>
+                <h3>Cours &amp; exercices</h3>
+                <p>Chaque exercice est décliné en pseudo-code, en C et en PHP. Le formulaire à côté envoie vos valeurs au serveur, qui exécute le PHP et renvoie le résultat.</p>
+                <div class="chips" style="margin-top:20px">
+                    <span class="chip">Notions générales</span><span class="chip">Les alternatives</span><span class="chip">Référentiel BTS SIO</span>
+                </div>
+                <span class="go">Ouvrir les cours <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+            </a>
+            <a href="groupe.html" class="card tilt b-narrow" style="--accent:var(--amber)">
+                <span class="big-num">02</span>
+                <span class="icon-badge"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+                <h3>Le groupe</h3>
+                <p>Quatre parcours différents, quatre CV à consulter en ligne ou en PDF.</p>
+                <span class="go">Voir les profils <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+            </a>
+            <a href="ecole.html" class="card tilt b-wide" style="--accent:var(--violet); grid-column: span 6; min-height: 240px">
+                <span class="card-img"><img src="assets/img/ecole3.png" alt="" loading="lazy"></span>
+                <span class="big-num">03</span>
+                <span class="icon-badge"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg></span>
+                <h3>L'école IRIS</h3>
+                <p>École d'informatique et du numérique à Paris 17e : formations, campus, vidéo et plan d'accès.</p>
+                <span class="go">Découvrir l'école <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="padding-top:0">
+    <div class="wrap">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow" data-reveal>L'équipe</span>
+                <h2 class="h-section" data-split>Quatre profils,<br><span class="hl-amber">zéro doublon.</span></h2>
+            </div>
+            <a href="groupe.html" class="btn btn-ghost magnetic" data-reveal>Tout le groupe <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="crew-row" data-stagger>
+                            <a href="cv-helder.html" class="card tilt crew-mini" style="--accent:#2ee6c8">
+                    <span class="avatar">HD</span>
+                    <div>
+                        <h3>Helder Dias Barroco</h3>
+                        <p>Développement web · Python · C</p>
+                    </div>
+                    <span class="member-role"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M16 13H8M16 17H8M10 9H8"/></svg> Voir le CV</span>
+                </a>
+                            <a href="cv-adam.html" class="card tilt crew-mini" style="--accent:#ffb224">
+                    <span class="avatar">AS</span>
+                    <div>
+                        <h3>Adam Semaoui</h3>
+                        <p>Algorithmique · Mathématiques</p>
+                    </div>
+                    <span class="member-role"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M16 13H8M16 17H8M10 9H8"/></svg> Voir le CV</span>
+                </a>
+                            <a href="cv-kerian.html" class="card tilt crew-mini" style="--accent:#9b8cff">
+                    <span class="avatar">KB</span>
+                    <div>
+                        <h3>Kerian Benoit</h3>
+                        <p>Lua · SQL · Dev de jeux</p>
+                    </div>
+                    <span class="member-role"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M16 13H8M16 17H8M10 9H8"/></svg> Voir le CV</span>
+                </a>
+                            <a href="cv-fabio.html" class="card tilt crew-mini" style="--accent:#ff6b8b">
+                    <span class="avatar">FM</span>
+                    <div>
+                        <h3>Fabio Morvan</h3>
+                        <p>Cybersécurité · Sécurité réseau</p>
+                    </div>
+                    <span class="member-role"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M16 13H8M16 17H8M10 9H8"/></svg> Voir le CV</span>
+                </a>
+                    </div>
+    </div>
+</section>
+
+<section class="section" style="padding-top:0">
+    <div class="wrap">
+        <div class="cta" data-reveal="zoom">
+            <span class="cta-ring"></span><span class="cta-ring"></span>
+            <h2 class="h-section">Prêt à tester notre code ?</h2>
+            <p class="lead">Saisissez vos valeurs, le serveur PHP fait le reste.</p>
+            <div class="btn-row">
+                <a href="cours.html#exo-moyenne" class="btn btn-primary magnetic"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg> Exécuter un exercice</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-grid">
+            <div>
+                <a href="index.html" class="brand"><img src="assets/img/logo.png" alt=""><span>CodeCrew</span></a>
+                <p>BTS SIO 1re année · IRIS Paris</p>
+            </div>
+            <nav class="footer-links">
+                <a href="ecole.html">École</a>
+                <a href="groupe.html">Groupe</a>
+                <a href="cours.html">Cours &amp; exercices</a>
+                <a href="documents.html">Nos documents</a>
+                <a href="fabio.html">Portfolio de Fabio</a>
+                <a href="kerian.html">Portfolio de Kerian</a>
+                <a href="portfolio.html">Projet hybride</a>
+            </nav>
+            <div class="footer-crew">
+                                    <a href="cv-helder.html" style="--c:#2ee6c8">Helder</a>
+                                    <a href="cv-adam.html" style="--c:#ffb224">Adam</a>
+                                    <a href="cv-kerian.html" style="--c:#9b8cff">Kerian</a>
+                                    <a href="cv-fabio.html" style="--c:#ff6b8b">Fabio</a>
+                            </div>
+        </div>
+        <p class="footer-legal">© 2026 CodeCrew — Projet e-enseignement réalisé en groupe (Algo, C, PHP)</p>
+    </footer>
+
+    <script src="assets/app.js"></script>
+</body>
+</html>
